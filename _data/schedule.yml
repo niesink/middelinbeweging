@@ -1,9 +1,5 @@
 weeks:
   - week: "Deze week"
     sessions:
-      - day: "Dinsdag 15 december"
+      - day: "Dinsdag 22 december"
         time: "19:00 - 20:00 uur"
-      - day: "Woensdag 16 december"
-        time: "19:00 - 20:00 uur"
-      - day: "Zaterdag 19 december"
-        time: "09:30 - 10:30 uur"
