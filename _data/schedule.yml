@@ -1,5 +1,7 @@
 weeks:
-  - week: "Volgende week"
+  - week: "Deze week"
     sessions:
       - day: "Dinsdag 29 december"
         time: "19:00 - 20:00 uur"
+      - day: "Zaterdag 2 januari"
+        time: "09:30 - 10:30 uur"
